@@ -22,7 +22,7 @@
 
 ## 👨‍💻 About Me
 
-I'm Zak, an engineer working across AI, software, and intelligent systems.
+I'm Zak, an engineer and technology consultant working across AI, software, and intelligent systems.
 
 I develop software and intelligent solutions, work with data and embedded systems, and conduct research in AI to tackle real-world problems.
 
