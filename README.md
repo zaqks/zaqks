@@ -22,14 +22,9 @@
 
 ## 👨‍💻 About Me
 
-I am Zak, an AI Engineer building production-ready AI systems, data pipelines, and full-stack applications across industrial, research, and startup environments.
-I specialize in AI, IoT systems, and data science & analytics, developing AI-driven applications, industrial data systems, and full-stack web platforms.
+I'm Zak, an engineer working across AI, software, and intelligent systems.
 
-Alongside engineering work, I conduct research in medical AI, applying deep learning to real-world healthcare problems, while actively contributing to the tech community by mentoring developers at OpenMindsClub and leading workshops and conferences on AI.
-
-I am passionate about bridging advanced AI research with real-world systems that deliver measurable impact.
-
-
+I develop software and intelligent solutions, work with data and embedded systems, and conduct research in AI to tackle real-world problems.
 
 ---
 
